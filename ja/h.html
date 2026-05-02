@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>7 Stars Hotel</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Cairo',sans-serif;
+}
+
+body{
+  background:#0a0a0a;
+  color:white;
+  scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+.navbar{
+  position:fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  padding:18px 40px;
+  background:rgba(0,0,0,0.7);
+  backdrop-filter:blur(10px);
+  z-index:1000;
+}
+
+.navbar a{
+  color:white;
+  text-decoration:none;
+  margin-left:15px;
+}
+
+.navbar a:hover{color:gold;}
+
+/* HERO */
+.hero{
+  height:100vh;
+  background:url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb') center/cover;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.hero h1{font-size:55px;}
+.hero p{color:#ccc;margin-top:10px;}
+
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:10px 25px;
+  border:1px solid gold;
+  color:gold;
+  text-decoration:none;
+}
+
+/* SECTIONS */
+section{
+  padding:90px 40px;
+}
+
+.title{
+  text-align:center;
+  color:gold;
+  font-size:32px;
+  margin-bottom:30px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+/* CARDS */
+.card{
+  background:#141414;
+  border-radius:12px;
+  overflow:hidden;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:scale(1.03);
+}
+
+.card img{
+  width:100%;
+  height:170px;
+  object-fit:cover;
+}
+
+.card h3{
+  padding:10px;
+}
+
+.price{
+  color:gold;
+  padding:0 10px 15px;
+}
+
+/* DETAIL PAGE STYLE */
+.detail{
+  padding:100px 40px;
+}
+
+.detail img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+  margin-bottom:10px;
+  border-radius:10px;
+}
+
+.back{
+  color:gold;
+  display:inline-block;
+  margin-bottom:20px;
+}
+
+/* SERVICE EXTRA IMAGES */
+.small-grid{
+  display:flex;
+  gap:10px;
+}
+
+.small-grid img{
+  width:33%;
+  height:100px;
+  object-fit:cover;
+  border-radius:8px;
+}
+
+/* FOOTER */
+footer{
+  background:#050505;
+  padding:60px;
+  text-align:center;
+  border-top:1px solid gold;
+}
+
+footer h2{color:gold;}
+
+footer p{color:#777;}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div><b>7 Stars Hotel</b></div>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#rooms">Rooms</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </div>
+</div>
+
+<!-- HOME -->
+<section id="home" class="hero">
+  <div>
+    <h1>Luxury Experience</h1>
+    <p>7-Star Comfort & Elegance</p>
+    <a class="btn" href="#rooms">Explore</a>
+  </div>
+</section>
+
+<!-- ROOMS LIST -->
+<section id="rooms">
+
+  <div class="title">Rooms</div>
+
+  <div class="grid">
+
+    <!-- ROOM 1 -->
+    <a href="#royal" class="card">
+      <img src="https://images.unsplash.com/photo-1560448075-bb485b067938">
+      <h3>Royal Suite</h3>
+      <p class="price">$600 / night</p>
+    </a>
+
+    <!-- ROOM 2 -->
+    <a href="#luxury" class="card">
+      <img src="https://images.unsplash.com/photo-1505693314120-0d443867891c">
+      <h3>Luxury Room</h3>
+      <p class="price">$350 / night</p>
+    </a>
+
+    <!-- ROOM 3 -->
+    <a href="#vip" class="card">
+      <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85">
+      <h3>VIP Room</h3>
+      <p class="price">$450 / night</p>
+    </a>
+
+  </div>
+</section>
+
+<!-- SERVICES LIST -->
+<section id="services">
+
+  <div class="title">Services</div>
+
+  <div class="grid">
+
+    <a href="#spa" class="card">
+      <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef">
+      <h3>Spa & Wellness</h3>
+    </a>
+
+    <a href="#dining" class="card">
+      <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2">
+      <h3>Fine Dining</h3>
+    </a>
+
+    <a href="#pool" class="card">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+      <h3>Infinity Pool</h3>
+    </a>
+
+  </div>
+</section>
+
+<!-- ================= ROOMS DETAILS ================= -->
+
+<div id="royal" class="detail">
+  <a class="back" href="#rooms">⬅ Back</a>
+  <h1>Royal Suite</h1>
+  <img src="https://images.unsplash.com/photo-1560448075-bb485b067938">
+  <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32">
+  <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85">
+  <p>Ultra luxury royal suite with sea view and king bed.</p>
+</div>
+
+<div id="luxury" class="detail">
+  <a class="back" href="#rooms">⬅ Back</a>
+  <h1>Luxury Room</h1>
+  <img src="https://images.unsplash.com/photo-1505693314120-0d443867891c">
+  <img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074">
+  <p>Modern luxury room with elegant design.</p>
+</div>
+
+<div id="vip" class="detail">
+  <a class="back" href="#rooms">⬅ Back</a>
+  <h1>VIP Room</h1>
+  <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85">
+  <p>VIP experience with premium services.</p>
+</div>
+
+<!-- ================= SERVICES DETAILS ================= -->
+
+<div id="spa" class="detail">
+  <a class="back" href="#services">⬅ Back</a>
+  <h1>Spa & Wellness</h1>
+  <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef">
+
+  <div class="small-grid">
+    <img src="https://images.unsplash.com/photo-1519821172142-ec3d6c4a0d24">
+    <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874">
+    <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35">
+  </div>
+
+  <p>Relax massage, sauna, full wellness experience.</p>
+</div>
+
+<div id="dining" class="detail">
+  <a class="back" href="#services">⬅ Back</a>
+  <h1>Fine Dining</h1>
+  <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2">
+
+  <div class="small-grid">
+    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0">
+    <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c">
+    <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba">
+  </div>
+
+  <p>Luxury gourmet restaurant experience.</p>
+</div>
+
+<div id="pool" class="detail">
+  <a class="back" href="#services">⬅ Back</a>
+  <h1>Infinity Pool</h1>
+  <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+  <p>Sky view infinity pool with luxury vibes.</p>
+</div>
+
+<!-- FOOTER -->
+<section id="contact">
+  <footer>
+    <h2>7 Stars Hotel</h2>
+    <p>Luxury beyond imagination ✨</p>
+    <p>📍 Beirut, Lebanon</p>
+    <p>📞 +961 70 123 456</p>
+  </footer>
+</section>
+
+</body>
+</html>
